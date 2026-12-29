@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SlideSnap — AI Chat & Markdown to Native Editable PowerPoint (.pptx)</title>
+  <meta name="description" content="Convert ChatGPT, Claude, Gemini, DeepSeek, Kimi & Markdown outlines into genuinely editable 16:9 PowerPoint (.pptx) decks with KPI cards, native tables, code blocks, and speaker notes. 100% local." />
+  <style>
+    :root { --bg: #0f172a; --ink: #0f172a; --muted: #475569; --accent: #2563eb; --amber: #f59e0b; --card: #ffffff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--ink); background: #f8fafc; line-height: 1.55; }
+    header { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #f8fafc; padding: 56px 24px 64px; }
+    .wrap { max-width: 1040px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .brand img { width: 44px; height: 44px; border-radius: 10px; }
+    .brand span { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+    h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.12; margin: 0 0 16px; max-width: 780px; }
+    .lead { font-size: 18px; color: #bfdbfe; max-width: 680px; margin: 0 0 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-block; padding: 13px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; }
+    .btn-primary { background: var(--amber); color: #0f172a; }
+    .btn-ghost { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
+    .hero-img { margin-top: 38px; border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.16); }
+    .hero-img img { width: 100%; display: block; }
+    section { padding: 56px 24px; }
+    h2 { font-size: 28px; margin: 0 0 24px; letter-spacing: -0.02em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .card { background: var(--card); border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; }
+    .card h3 { margin: 0 0 8px; font-size: 17px; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .price-card { background: #fff; border: 2px solid #e2e8f0; border-radius: 16px; padding: 26px; }
+    .price-card.featured { border-color: var(--accent); box-shadow: 0 12px 30px rgba(37,99,235,0.12); }
+    .price { font-size: 36px; font-weight: 800; margin: 8px 0; }
+    .price small { font-size: 14px; font-weight: 600; color: var(--muted); }
+    ul { padding-left: 18px; color: var(--muted); font-size: 14px; }
+    li { margin-bottom: 6px; }
+    footer { background: #0f172a; color: #94a3b8; padding: 28px 24px; font-size: 13px; }
+    footer a { color: #cbd5e1; margin-right: 18px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <img src="assets/icon128.png" alt="SlideSnap icon" />
+        <span>SlideSnap</span>
+      </div>
+      <h1>Turn AI Chats &amp; Markdown into Editable PowerPoint (.pptx) Decks</h1>
+      <p class="lead">Works locally with ChatGPT, Claude, Gemini, DeepSeek, Perplexity, Kimi, Doubao, and Quick Paste outlines. Real native text boxes, KPI cards, PowerPoint tables, code panels, and speaker notes — zero cloud uploads.</p>
+      <div class="cta-row">
+        <a id="buyBtn" class="btn btn-primary" href="#pricing">Get Pro Lifetime — $14.90</a>
+        <a class="btn btn-ghost" href="#features">Explore Features</a>
+      </div>
+      <div class="hero-img">
+        <img src="assets/screenshot_01_hero_1280x800.png" alt="SlideSnap turning AI outline into editable PowerPoint deck" />
+      </div>
+    </div>
+  </header>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Built for Real Presentations, Not Flat Screenshots</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Native Editable .pptx</h3>
+          <p>Every heading, bullet, KPI card, table cell, and code snippet is a true OOXML PowerPoint object — edit fonts, colors, and numbers directly in PowerPoint, WPS, or Google Slides.</p>
+        </div>
+        <div class="card">
+          <h3>7 AI Platforms + Quick Paste</h3>
+          <p>Captures outlines from ChatGPT, Claude, Gemini, DeepSeek, Perplexity, Kimi, and Doubao, or paste raw Markdown slides separated by <code>---</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Smart Layouts &amp; Notes</h3>
+          <p>Automatically builds Cover, KPI Highlight, Two-Column, Native Table, Dark Code, and continuation slides — plus real Speaker Notes panes.</p>
+        </div>
+        <div class="card">
+          <h3>100% Local Privacy</h3>
+          <p>Zero backend servers, zero analytics, zero browsing-history access. Requests <code>activeTab</code> only when you click the icon.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" style="background:#eff6ff;">
+    <div class="wrap">
+      <h2>Simple Pricing — No Subscription Fatigue</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Free</h3>
+          <div class="price">$0 <small>forever</small></div>
+          <ul>
+            <li>2 native editable .pptx decks per day</li>
+            <li>Up to 8 slides per deck</li>
+            <li>Executive Navy theme included</li>
+            <li>Native tables, code blocks &amp; speaker notes</li>
+            <li>Unlimited Markdown (.md) outline exports</li>
+          </ul>
+        </div>
+        <div class="price-card featured">
+          <h3>Pro Lifetime License</h3>
+          <div class="price">$14.90 <small>one-time USD</small></div>
+          <ul>
+            <li>Unlimited .pptx deck exports every day</li>
+            <li>Unlimited slides per presentation</li>
+            <li>All 4 Executive Themes (Navy, Slate, Editorial, Emerald)</li>
+            <li>Instant license key activation — no account needed</li>
+            <li>Secure checkout &amp; global tax handling via Creem.io</li>
+          </ul>
+          <a id="buyBtn2" class="btn btn-primary" href="#pricing" style="margin-top:10px;display:inline-block;">Buy SlideSnap Pro — $14.90</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund.html">Refund Policy</a>
+        <a href="mailto:wu892355227@gmail.com">Support: wu892355227@gmail.com</a>
+      </p>
+      <p>© 2026 SlideSnap · AgentPulse Studio. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
