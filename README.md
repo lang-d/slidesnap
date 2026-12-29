@@ -21,11 +21,12 @@
 - **Pro Lifetime ($14.90 USD one-time via Creem.io)**: Unlimited decks, unlimited slides, all 4 executive themes (`Navy`, `Slate`, `Editorial`, `Emerald`). One license key works across **Web, VS Code, Cursor, Edge & Firefox**.
 
 [Get SlideSnap Pro Lifetime ($14.90) &rarr;](https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB)
+
 ## Install & AgentPulse Ecosystem
 
 - **Microsoft Edge Add-ons (Live)**: https://microsoftedge.microsoft.com/addons/detail/ebnaglgofhehjlhjbkelanbhbnkljkjp
 - **VS Code Marketplace**: https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.slidesnap-pptx
 - **Live Web App (Free Daily Tier)**: https://slidesnap.doushahelp.win/
 - **4-in-1 Offline Portable HTML Suite + CLI**: https://lang-d.github.io/agentpulse-suite/
-- **Zero-Dependency MCP Server (io.github.lang-d/agentpulse-office-mcp)**: https://github.com/lang-d/agentpulse-office-mcp
-- **All-Access Pro Lifetime Bundle ($24.90 one-time — unlocks all 4 tools)**: https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
+- **Zero-Dependency MCP Server (`io.github.lang-d/agentpulse-office-mcp`)**: https://github.com/lang-d/agentpulse-office-mcp
+- **All-Access Pro Lifetime Bundle (`$24.90` one-time — unlocks all 4 tools)**: https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
