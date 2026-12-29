@@ -312,3 +312,19 @@ function init() {
 }
 
 init();
+
+if (document.documentElement.lang === "zh-CN") {
+  const m = {
+    loadSampleBtn: "重置示例大纲",
+    downloadPptxBtn: "下载可编辑 PPTX",
+    downloadMdBtn: "导出 Markdown (.md)",
+    buyBtnPlayground: "解锁 Pro 永久版 ($14.90)",
+    buyBtn: "购买 SlideSnap Pro — $14.90",
+    buyBundleBtn: "四件套全家桶 — $24.90",
+    activateBtn: "激活密钥",
+  };
+  for (const [id, txt] of Object.entries(m)) { const el = document.getElementById(id); if (el) el.textContent = txt; }
+  const li = document.getElementById("licenseInput"); if (li) li.placeholder = "粘贴 Creem.io 永久激活码…";
+  const sm = document.querySelector("#unlockDetails summary"); if (sm) sm.textContent = "已有 Pro 激活码？点击此处直接激活（网页版 / VS Code / 浏览器扩展通用）";
+  const qb = document.getElementById("quotaBadge"); if (qb && !qb.classList.contains("pro")) qb.textContent = qb.textContent.replace("Free today:", "今日免费额度:").replace(".pptx decks left (up to", "份 PPTX（每份≤").replace("slides)", "页）");
+}
