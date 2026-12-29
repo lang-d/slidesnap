@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://slidesnap.doushahelp.win/sitemap.xml

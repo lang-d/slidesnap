@@ -1,0 +1,23 @@
+# SlideSnap — Markdown & AI Chat to Native Editable PowerPoint (`.pptx`)
+
+![SlideSnap Hero](assets/screenshot_01_hero_1280x800.png)
+
+**[Try the Live Browser App (100% Local, Zero Upload) &rarr;](https://slidesnap.doushahelp.win/)**  
+**[Install on VS Code Marketplace &rarr;](https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.slidesnap-pptx)**  
+**[Download `.vsix` Releases (Cursor / Windsurf / VSCodium) &rarr;](https://github.com/lang-d/slidesnap/releases)**
+
+## Why SlideSnap vs. Cloud Slide Tools & Pandoc?
+
+| Feature | SlideSnap | Pandoc | Cloud AI Slide Apps (Gamma/etc.) |
+| --- | --- | --- | --- |
+| Zero install / runs in browser | **Yes (100% local)** | No (CLI install) | Cloud upload required |
+| Native editable PowerPoint shapes & `<a:tbl>` tables | **Yes** | Basic | Often flat / subscription lock |
+| Auto KPI Cards + Dark Code Panels | **Yes** | No | Manual |
+| Presenter Speaker Notes (`notesSlide`) | **Yes** | Limited | Paid |
+| One-time lifetime license | **$14.90 one-time** | Free | \$10–\$20/month |
+
+## Pricing
+- **Free**: 2 editable `.pptx` decks/day (up to 8 slides, `Executive Navy` theme) + unlimited Markdown outline export.
+- **Pro Lifetime ($14.90 USD one-time via Creem.io)**: Unlimited decks, unlimited slides, all 4 executive themes (`Navy`, `Slate`, `Editorial`, `Emerald`). One license key works across **Web, VS Code, Cursor, Edge & Firefox**.
+
+[Get SlideSnap Pro Lifetime ($14.90) &rarr;](https://www.creem.io/product/prod_2MrXJfu2EbZ429RIB7BkLB)
