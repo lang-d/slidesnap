@@ -29,6 +29,6 @@
 - **Microsoft Edge Add-ons (Live)**: https://microsoftedge.microsoft.com/addons/detail/ebnaglgofhehjlhjbkelanbhbnkljkjp
 - **VS Code Marketplace**: https://marketplace.visualstudio.com/items?itemName=agentpulsestudio.slidesnap-pptx
 - **Live Web App (Free Daily Tier)**: https://slidesnap.doushahelp.win/
-- **4-in-1 Offline Portable HTML Suite + CLI**: https://lang-d.github.io/agentpulse-suite/
+- **5-in-1 Offline Portable HTML Suite + CLI**: https://lang-d.github.io/agentpulse-suite/
 - **Zero-Dependency MCP Server (`io.github.lang-d/agentpulse-office-mcp`)**: https://github.com/lang-d/agentpulse-office-mcp
-- **All-Access Pro Lifetime Bundle (`$24.90` one-time — unlocks all 4 tools)**: https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
+- **All-Access Pro Lifetime Bundle (`$24.90` one-time — unlocks all 5 tools (including SpecSnap & SchemaSnap))**: https://www.creem.io/product/prod_7CgK5zqZ88SZP57m7xjuJk
