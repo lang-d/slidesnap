@@ -137,7 +137,7 @@ function renderThemes() {
       if (locked) {
         const box = $("unlockDetails");
         if (box) box.open = true;
-        toast(`${t.label} unlocks with SlideSnap Pro ($14.90 one-time).`, true);
+        toast(`${t.label} unlocks with SlideSnap Pro ($7.90 one-time).`, true);
         return;
       }
       selectedTheme = t.id;
@@ -251,7 +251,7 @@ function init() {
     if (!quota.allowed) {
       const box = $("unlockDetails");
       if (box) box.open = true;
-      toast(`Daily free limit (${FREE_DAILY_PPTX_LIMIT} .pptx decks) reached. Unlock Pro Lifetime ($14.90) for unlimited exports!`, true);
+      toast(`Daily free limit (${FREE_DAILY_PPTX_LIMIT} .pptx decks) reached. Unlock Pro Lifetime ($7.90, $6.32 w/ NEWYEAR27) for unlimited exports!`, true);
       return;
     }
     const active = deck.slides.filter((s) => s.selected !== false);
@@ -318,9 +318,9 @@ if (document.documentElement.lang === "zh-CN") {
     loadSampleBtn: "重置示例大纲",
     downloadPptxBtn: "下载可编辑 PPTX",
     downloadMdBtn: "导出 Markdown (.md)",
-    buyBtnPlayground: "解锁 Pro 永久版 ($14.90)",
-    buyBtn: "购买 SlideSnap Pro — $14.90",
-    buyBundleBtn: "四件套全家桶 — $24.90",
+    buyBtnPlayground: "解锁 Pro 永久版 ($7.90)",
+    buyBtn: "购买 SlideSnap Pro — $7.90",
+    buyBundleBtn: "六合一套装 — $14.90",
     activateBtn: "激活密钥",
   };
   for (const [id, txt] of Object.entries(m)) { const el = document.getElementById(id); if (el) el.textContent = txt; }
